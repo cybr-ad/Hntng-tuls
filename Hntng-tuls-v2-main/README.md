@@ -28,7 +28,7 @@ chmod +x install_tools.sh api_setup.sh
 sudo ./install_tools.sh
 
 # 4. Reload your shell environment
-source ~/.bashrc   # or: source /etc/profile.d/bugbounty.sh
+source ~/.zshrc   # or: source /etc/profile.d/bugbounty.sh
 ```
 
 ### Common Run Options
