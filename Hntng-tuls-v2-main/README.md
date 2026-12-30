@@ -17,8 +17,8 @@
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/cybr-ad/hun8g-tul.git
-cd hun8g-tul
+git clone https://github.com/cybr-ad/Hntng-tuls-v2-main.git
+cd Hntng-tuls-v2-main
 
 # 2. (Optional) Add any API keys you have — blank entries are skipped
 nano api_keys.txt
